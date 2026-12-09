@@ -1,0 +1,4 @@
+dados.db
+secret.key
+__pycache__/
+*.pyc
